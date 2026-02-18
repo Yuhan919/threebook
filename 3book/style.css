@@ -1,0 +1,159 @@
+body {
+  margin: 0;
+  background: #dee5d8;
+  color: #4c4155;
+  font-family: "Times New Roman", serif;
+  overflow-x: hidden;
+}
+
+/* ===== HERO ===== */
+
+.hero {
+  position: relative;
+  height: 100vh;
+}
+
+/* ===== 作者 ===== */
+
+.author {
+  position: absolute;
+  top: -10px;
+  right: 120px;
+  max-width: 360px;
+  text-align: right;
+}
+
+.author-name {
+  font-size: 30px;
+}
+
+.author-text {
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  opacity: 2;
+}
+
+/* ===== 顶部横向书籍 ===== */
+
+.book-column {
+  position: relative;
+  width: 100%;
+
+  display: flex;
+  justify-content: flex-start; /* 靠左 */
+  gap: -15px;
+
+  margin-top: 150px;      /* 控制上下位置（中上部） */
+  margin-left: 120px;      /* 控制离左边的距离 */
+}
+
+
+.book-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.book-item img {
+  width: 120px;
+  transition: transform 0.3s ease;
+}
+
+.book-item:hover img {
+  transform: scale(1.06);
+}
+
+.book-text {
+  margin-top: 12px;
+  font-size: 14px;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.book-item:hover .book-text {
+  opacity: 0.6;
+  transform: translateY(0);
+}
+
+
+/* ===== 右下角 ===== */
+
+.vertical-titles {
+  position: absolute;
+  right: 100px;
+  bottom: -800px;
+  font-size: 22px;
+  line-height: 1.4;
+  text-align: right;
+
+  font-family: "Cactus Classical Serif", serif;
+}
+
+
+/* ===== SCROLL ===== */
+
+.scroll-section {
+  padding: 200px 0 200px;
+}
+
+/* ===== FILTER ===== */
+
+.filter-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 90px;
+  margin-bottom: 80px;
+  position: relative;
+  top: -500px; /* 往上拉 */
+}
+
+.filter-btn {
+  background: none;
+  border: 1px solid #4f4656;
+  padding: 6px 15px;
+  border-radius: 0;           /* 🔹 改成方角 */
+  font-family: inherit;
+  opacity: 0.45;
+  cursor: pointer;
+  transition: all 0.25s ease; /* 平滑过渡 */
+  font-size: 17px;  /* ← 新加或改大 */
+}
+
+
+
+.filter-btn.active {
+  opacity: 1;
+  border-color: #53495e;      /* 🔹 边框颜色变深 */
+  background-color: #615a6b;  /* 🔹 点击时可以加背景色 */
+  color: #bcc9b9;             /* 🔹 文字颜色加深 */
+  text-decoration: underline;
+}
+
+/* ===== STORY ===== */
+
+.story-list {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  line-height: 1.2; /* 控制整体行间距，更紧凑 */
+  position: relative;
+  top: -500px; /* 往上拉 */
+}
+
+.story-item {
+  display: block;
+  margin-bottom: 20px;       /* 控制每条故事之间的垂直间距 */
+  font-size: 15px;
+  color: #554a5d;
+  text-decoration: underline; /* 🔹 增加下划线 */
+  opacity: 0.75;
+  line-height: 1;           /* 单条文本行高，更紧凑 */
+}
+
+.story-item:hover {
+  opacity: 1;
+}
